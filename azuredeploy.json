@@ -1,0 +1,14 @@
+axuredeploy.json
+{
+"$schema":
+"http://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+"conentVersion":1.0.0.0".
+"parameters":{
+"vmName":{
+"type":"string",
+"defaultValue":"myVm"}
+},
+"variables":{},
+"resources":[],
+"outputs":{}
+}
