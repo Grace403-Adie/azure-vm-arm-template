@@ -6,9 +6,10 @@ axuredeploy.json
 "parameters":{
 "vmName":{
 "type":"string",
-"defaultValue":"myVm"}
+"defaultValue":"myVM"}
 },
-"variables":{},
+"variables":{"vnetName":"mynet",
+"subnetName":"mySubnet"},
 "resources":[],
 "outputs":{}
 }
